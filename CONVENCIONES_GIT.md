@@ -33,3 +33,4 @@ Tipos permitidos:
 4. Revisar los cambios antes de confirmarlos.
 5. Utilizar Pull Requests para integrar cambios.
 6. Verificar el funcionamiento antes de integrar.
+7. Documentar los cambios realizados en cada actualización del proyecto.
